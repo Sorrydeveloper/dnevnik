@@ -42,7 +42,7 @@
     {"id": 302, "day": 3, "num": 2, "subjectId": 2, "parity": 0, "room": ""},
     {"id": 303, "day": 3, "num": 3, "subjectId": 8, "parity": 0, "room": ""},
     {"id": 304, "day": 3, "num": 4, "subjectId": 22, "parity": 0, "room": ""},
-    {"id": 305, "day": 3, "num": 5, "subjectId": 5, "parity": 0, "room": ""},
+    {"id": 305, "day": 3, "num": 5, "subjectId": 7, "parity": 0, "room": ""},
     {"id": 306, "day": 3, "num": 6, "subjectId": 13, "parity": 0, "room": ""},
     {"id": 401, "day": 4, "num": 1, "subjectId": 25, "parity": 0, "room": ""},
     {"id": 402, "day": 4, "num": 2, "subjectId": 1, "parity": 0, "room": ""},
@@ -50,7 +50,7 @@
     {"id": 404, "day": 4, "num": 4, "subjectId": 3, "parity": 0, "room": ""},
     {"id": 405, "day": 4, "num": 5, "subjectId": 22, "parity": 0, "room": ""},
     {"id": 406, "day": 4, "num": 6, "subjectId": 31, "parity": 0, "room": ""},
-    {"id": 407, "day": 4, "num": 7, "subjectId": 7, "parity": 0, "room": ""},
+    {"id": 407, "day": 4, "num": 7, "subjectId": 5, "parity": 0, "room": ""},
     {"id": 408, "day": 4, "num": 8, "subjectId": 38, "parity": 0, "room": ""},
     {"id": 501, "day": 5, "num": 1, "subjectId": 3, "parity": 0, "room": ""},
     {"id": 502, "day": 5, "num": 2, "subjectId": 16, "parity": 0, "room": ""},
@@ -81,6 +81,8 @@
     {"num": 8, "start": 880, "end": 920}
   ],
   "homework": [
-    {"id": 1001, "subjectId": 22, "date": "2026-12-09", "text": "Тестовое общее ДЗ по математике"}
+    {"id": 1002, "subjectId": 5, "date": "2026-12-10", "text": "Стр. 112 «Что мы знаем о ледниках»"},
+    {"id": 1003, "subjectId": 22, "date": "2026-12-10", "text": "№ 2.539 (б, г)"},
+    {"id": 1004, "subjectId": 3, "date": "2026-12-10", "text": "§ 18 «Индия в Средние века» полностью"}
   ]
 }
